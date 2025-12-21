@@ -12,6 +12,7 @@ Patch1:       z8530drv-buildserv.diff
 URL:          https://yaina.de/jreuter/linux/scc.en.html
 # Patch:   z8530drv-utils-3.0.dif
 
+BuildRequires:	make
 %description
 Utilities for the generic Z8530 AX.25 device driver
 
